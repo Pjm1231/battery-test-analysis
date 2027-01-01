@@ -1,0 +1,5 @@
+lot,cells,first_pass,first_yield,latest_pass,latest_yield,retested_cells,first_ocv_only,first_acir_only,first_both,first_invalid
+A,20,18,90.0%,19,95.0%,2,1,1,0,0
+B,20,16,80.0%,18,90.0%,4,0,3,1,0
+C,20,19,95.0%,20,100.0%,1,1,0,0,0
+Overall,60,53,88.3%,57,95.0%,7,2,4,1,0
